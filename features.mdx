@@ -1,0 +1,133 @@
+---
+title: Core Features of Telugunti Ramcharan
+description: Explore the main capabilities of the platform for efficient documentation management and collaboration.
+---
+
+## Overview
+
+Telugunti Ramcharan provides powerful tools to streamline your documentation workflows. You can organize content into structured projects, track changes with version control, collaborate seamlessly with teams, search efficiently using tags, and export documents for sharing. These features help you maintain high-quality docs at scale.
+
+<Callout kind="info">
+  Start by creating a project to unlock all core features.
+</Callout>
+
+## Key Features
+
+Discover the essential capabilities through these feature cards.
+
+<Columns cols={3}>
+  <Card title="Project Organization" icon="folder" href="#organizing-documents">
+    Group your docs into projects for better structure and access control.
+  </Card>
+  <Card title="Version Control" icon="git-branch" href="#version-control">
+    Track changes, revert updates, and maintain doc history effortlessly.
+  </Card>
+  <Card title="Team Collaboration" icon="users" href="#collaboration">
+    Invite teammates, assign roles, and review changes in real-time.
+  </Card>
+  <Card title="Search and Tagging" icon="search" href="#search-tagging">
+    Find content quickly with powerful search and custom tags.
+  </Card>
+  <Card title="Export Options" icon="download" href="#export-sharing">
+    Share docs via PDF, Markdown, or public links.
+  </Card>
+</Columns>
+
+## Organizing Documents into Projects
+
+You organize documents by creating projects, which act as containers for related content. Each project supports folders, permissions, and metadata.
+
+<Steps>
+  <Step title="Create Project" icon="plus">
+    Navigate to the dashboard and click "New Project".
+  </Step>
+  <Step title="Add Folders" icon="folder">
+    Drag and drop files or create subfolders for hierarchy.
+  </Step>
+  <Step title="Set Permissions" icon="lock">
+    Assign read/write access to team members.
+  </Step>
+</Steps>
+
+```javascript
+// Example: API call to create a project
+const response = await fetch('https://api.example.com/v1/projects', {
+  method: 'POST',
+  headers: { 'Authorization': 'Bearer YOUR_API_KEY' },
+  body: JSON.stringify({
+    name: 'My Docs Project',
+    description: 'Project for API documentation'
+  })
+});
+```
+
+## Version Control for Docs
+
+Version control lets you commit changes, view diffs, and roll back to previous states. Every edit creates a new version with timestamps and authors.
+
+<CodeGroup tabs="Web,CLI">
+  ```javascript
+  // Web UI: Click "Commit" after edits
+  await commitChanges({
+    projectId: 'proj_123',
+    message: 'Update API endpoints',
+    changes: ['/docs/api.md']
+  });
+  ```
+  ```bash
+  # CLI: Commit from terminal
+  telugunti commit -p proj_123 -m "Add search feature"
+  telugunti revert proj_123 v1.2
+  ```
+</CodeGroup>
+
+## Collaboration Tools for Teams
+
+Collaborate with real-time editing, comments, and @mentions. Different roles provide granular control.
+
+<Tabs>
+  <Tab title="Editor Role" icon="edit-3">
+    Edit content and approve merges.
+  </Tab>
+  <Tab title="Reviewer Role" icon="eye">
+    Add comments and suggest changes.
+
+    <Callout kind="tip">
+      Use @mentions to notify teammates directly.
+    </Callout>
+  </Tab>
+  <Tab title="Admin Role" icon="shield">
+    Manage projects and users.
+  </Tab>
+</Tabs>
+
+## Search and Tagging Functionalities
+
+Tag documents with custom labels for quick filtering. Full-text search indexes all content.
+
+| Feature | Description | Example Tags |
+|---------|-------------|--------------|
+| Tags | Custom labels | `api`, `v1.2`, `internal` |
+| Search | Full-text query | `endpoint auth` |
+| Filters | Combine tags | `api + deprecated` |
+
+## Export and Sharing Options
+
+Export projects to various formats and generate shareable links.
+
+<Expandable title="Advanced Export Settings" default-open="false">
+  Configure exports with watermarks, custom branding, and password protection.
+</Expandable>
+
+```mermaid
+graph LR
+    A[Project] --> B{Export?}
+    B -->|Yes| C[PDF/MD/HTML]
+    B -->|No| D[Share Link]
+    C --> E[Download]
+    D --> F[Public Access]
+```
+
+<Callout kind="success">
+  Explore [Quickstart](/quickstart) to try these features hands-on.
+</Callout>

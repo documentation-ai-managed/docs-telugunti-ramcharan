@@ -1,0 +1,130 @@
+---
+title: Introduction to Telugunti Ramcharan
+description: Discover Telugunti Ramcharan, your default documentation space for organizing and managing project documentation with ease.
+---
+
+## Overview
+
+Telugunti Ramcharan provides a centralized space to organize, manage, and publish your project documentation. You create pages, embed interactive components, and collaborate seamlessly without complex setups. This platform supports MDX for rich, dynamic content that engages your users.
+
+## Key Features
+
+Explore the core capabilities that make Telugunti Ramcharan your go-to documentation solution.
+
+<Columns cols={3}>
+  <Card title="Rich MDX Components" icon="code" href="/guides/components">
+    Build engaging docs with `<Callout>`, `<Steps>`, `<Tabs>`, and more for interactive experiences.
+  </Card>
+  <Card title="Version Control" icon="git-branch" href="/guides/versioning">
+    Track changes, collaborate with teams, and maintain history effortlessly.
+  </Card>
+  <Card title="Customizable Themes" icon="palette" href="/configuration/themes">
+    Tailor your docs with brand colors like `#3B82F6` and custom layouts.
+  </Card>
+</Columns>
+
+## Quick Start
+
+Get up and running in minutes.
+
+<Steps>
+  <Step title="Create Account" icon="user-plus">
+    Sign up at `https://teluguntiramcharan.com` with your email.
+  </Step>
+  <Step title="New Workspace" icon="plus">
+    Click "New Workspace" and name it for your project.
+  </Step>
+  <Step title="Add First Page" icon="file-plus">
+    
+````mdx
+<CodeGroup tabs="MDX,Markdown">
+```mdx
+---
+title: My First Doc
+description: Hello world.
+---
+## Welcome
+Start writing here.
+```
+```markdown
+# My First Doc (Markdown)
+
+## Welcome
+
+Start writing here.
+```
+</CodeGroup>
+````
+
+    Paste the code above into your new page.
+  </Step>
+  <Step title="Publish" icon="globe">
+    Hit "Publish" to share your live documentation.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Pro tip: Use `{brandColor: '#3B82F6'}` in your theme config for instant branding.
+</Callout>
+
+## Quick Navigation
+
+Jump to essential sections.
+
+<Columns cols={2}>
+  <Card title="Quickstart Guide" icon="rocket" href="/quickstart">
+    Build your first complete documentation site.
+  </Card>
+  <Card title="Authentication" icon="shield" href="/authentication">
+    Secure your docs with API keys and tokens.
+  </Card>
+  <Card title="Configuration" icon="settings" href="/configuration">
+    Customize layouts, themes, and components.
+  </Card>
+  <Card title="Changelog" icon="git-commit" href="/changelog">
+    Stay updated with the latest releases.
+  </Card>
+</Columns>
+
+## Why Choose Telugunti Ramcharan
+
+Compare key benefits across common needs.
+
+<Tabs>
+  <Tab title="Ease of Use" icon="smile">
+    No coding required for basic sites. Drag-and-drop pages and auto-generates navigation.
+  </Tab>
+  <Tab title="Performance" icon="zap">
+    Lightning-fast rendering with `<100ms` load times, even for complex MDX.
+  </Tab>
+  <Tab title="Scalability" icon="trending-up">
+    Handles `>10,000` pages per workspace without slowdowns.
+  </Tab>
+</Tabs>
+
+## Brand Guidelines
+
+Maintain consistency with Telugunti Ramcharan's visual identity.
+
+<Callout kind="info">
+  Primary brand color: `#3B82F6`. Use it for headers, buttons, and accents.
+</Callout>
+
+```css
+:root {
+  --brand-primary: #3B82F6;
+  --brand-secondary: #1D4ED8;
+}
+```
+
+Apply this in your theme config:
+
+````javascript
+const theme = {
+  colors: {
+    primary: '#3B82F6'
+  }
+};
+````
+
+Follow these guidelines to ensure your docs align with the platform's polished look. For full specs, see the [configuration guide](/configuration).

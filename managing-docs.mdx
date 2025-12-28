@@ -1,0 +1,149 @@
+---
+title: Managing Your Project Documentation
+description: Learn how to create, edit, and maintain documentation within your spaces for optimal organization.
+---
+
+## Overview
+
+Telugunti Ramcharan provides a powerful documentation space to organize your project docs. You create, edit, and structure pages using MDX format, supporting components for rich content. Follow these guidelines to maintain clear, scalable documentation.
+
+<Callout kind="tip">
+  Start with a clear structure using frontmatter and hierarchical headings for better navigation.
+</Callout>
+
+## Creating and Editing Doc Pages
+
+Use the editor to create new pages or edit existing ones. Each page starts with YAML frontmatter defining title and description.
+
+<Steps>
+  <Step title="Create New Page" icon="plus">
+    Navigate to your space and click "New Doc". Name it `managing-docs.mdx`.
+  </Step>
+  <Step title="Add Frontmatter" icon="edit">
+    Insert YAML at the top:
+
+````mdx
+```yaml
+---
+title: "Your Page Title"
+description: "Brief page description"
+---
+```
+````
+  </Step>
+  <Step title="Write Content" icon="pen">
+    Use H2 headings (##) for sections. Add components like `<Callout>` for emphasis.
+  </Step>
+  <Step title="Preview and Save" icon="eye">
+    Preview changes live, then commit with a descriptive message like "Add editing guide".
+  </Step>
+</Steps>
+
+## Structuring Hierarchical Content
+
+Organize docs with nested sections. Use frontmatter for metadata, H2 for main topics, H3 for subtopics.
+
+<CodeGroup tabs="Frontmatter,Headings">
+  ```yaml
+  ---
+  title: "API Guide"
+  description: "REST API documentation"
+  ---
+  ```
+
+  ```mdx
+  ## Endpoints
+
+  ### GET /users
+  Retrieve users list.
+
+  #### Parameters
+  - `limit`: Number of results.
+  ```
+</CodeGroup>
+
+<Expandable title="Advanced Nesting" default-open="false">
+  Maintain hierarchy: H2 → H3 → H4. Avoid skipping levels to ensure proper sidebar navigation.
+
+  For complex pages, use anchor links: `[Jump to details](#parameters)`.
+</Expandable>
+
+```mermaid
+graph TD
+    A[Frontmatter] --> B[H2 Overview]
+    B --> C[H3 Subsections]
+    C --> D[H4 Details]
+    D --> E[Components & Code]
+```
+
+## Adding Multimedia and Embeds
+
+Enhance pages with images, videos, and iframes. Use JSX components for embeds.
+
+<Tabs>
+  <Tab title="Image" icon="image">
+    ```jsx
+    <Image
+      src="https://example.com/screenshot.png"
+      alt="Dashboard overview"
+      width="800"
+      height="400"
+    />
+    ```
+  </Tab>
+  <Tab title="Video" icon="video">
+    ```jsx
+    <Video
+      src="https://youtube.com/embed/dQw4w9WgXcQ"
+      title="Tutorial video"
+      width="560"
+      height="315"
+    />
+    ```
+  </Tab>
+  <Tab title="Iframe" icon="layout">
+    ```jsx
+    <Iframe
+      src="https://docs.google.com/forms/d/e/form"
+      title="Feedback form"
+      width="100%"
+      height="500"
+    />
+    ```
+  </Tab>
+</Tabs>
+
+## Workflow for Updates and Reviews
+
+Maintain quality with a review process.
+
+| Step | Action | Tools |
+|------|--------|-------|
+| Draft | Write in branch | Editor preview |
+| Review | Assign reviewers | Comments, suggestions |
+| Merge | Resolve feedback | Pull request |
+| Publish | Deploy changes | Auto-build |
+
+<Callout kind="info">
+  Use semantic commit messages: `feat: add multimedia guide` or `fix: correct heading levels`.
+</Callout>
+
+## Best Practices
+
+Follow these to keep docs scalable.
+
+<Columns cols={3}>
+  <Card title="Consistent Structure" icon="file-text">
+    Always use frontmatter and start with H2.
+  </Card>
+  <Card title="Component Variety" icon="layers">
+    Mix 5-8 components per page for engagement.
+  </Card>
+  <Card title="Accessibility" icon="accessibility">
+    Add `alt` text, proper headings, and escape `{variables}` with backticks.
+  </Card>
+</Columns>
+
+<Callout kind="success">
+  Regularly audit docs for outdated content and update using the workflow above.
+</Callout>

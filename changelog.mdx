@@ -1,0 +1,127 @@
+---
+title: Changelog
+description: Track the latest updates, improvements, and new features in Telugunti Ramcharan.
+---
+
+## Recent Updates
+
+Stay current with the latest releases. You receive automatic notifications for major versions.
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Added real-time collaboration for shared documentation spaces
+- Introduced customizable brand colors, including support for `#3B82F6`
+- New export options for PDF and Markdown bundles
+
+## Improvements
+
+- Enhanced search with fuzzy matching and filters
+- Faster page rendering by `>50%`
+
+## Bug Fixes
+
+- Fixed sidebar navigation collapse on mobile
+- Resolved attachment upload failures for files `>10MB`
+
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Integrated version history with diff viewer
+- Added template gallery for quick project setup
+
+## Improvements
+
+- Optimized database queries reducing load times
+- Better keyboard shortcuts, including `<kbd>Ctrl</kbd>+<kbd>K</kbd>` for search
+
+## Bug Fixes
+
+- Corrected link resolution in cross-page references
+- Fixed dark mode toggle persistence
+
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["breaking", "feature"]}>
+
+## Initial Release
+
+- Core documentation management with pages, folders, and search
+- User authentication via `https://auth.example.com`
+- Basic dashboard at `https://dashboard.example.com`
+
+## Breaking Changes
+
+- Updated API base URL from `/v0` to `/v1`
+
+</Update>
+
+## Upcoming Features
+
+Preview what's coming next. These enhancements focus on collaboration and integrations.
+
+<Columns cols={2}>
+  <Card title="AI Assistant" icon="zap" href="#">
+    Generate summaries and suggest content structure automatically.
+  </Card>
+  <Card title="Webhook Support" icon="github" href="#">
+    Receive events at your `https://your-webhook-url.com/webhook`.
+  </Card>
+  <Card title="Advanced Analytics" icon="bar-chart" href="#">
+    Track page views and engagement metrics.
+  </Card>
+</Columns>
+
+## Migration Guide
+
+Follow these steps to upgrade smoothly. Test in a staging environment first.
+
+<Callout kind="info">
+  Backup your data before migrating. Use the export feature from v1.1.0+.
+</Callout>
+
+<Steps>
+  <Step title="Update Package" icon="download">
+
+    Install the latest version across platforms.
+
+````jsx
+<CodeGroup tabs="npm,yarn">
+```bash
+npm install telugunti-ramcharan@latest
+```
+```bash
+yarn add telugunti-ramcharan@latest
+```
+</CodeGroup>
+````
+
+  </Step>
+  <Step title="Update Configuration" icon="settings">
+
+    Adjust your config for new API endpoints.
+
+````javascript
+// config.js
+module.exports = {
+  apiUrl: 'https://api.example.com/v1',  // Updated from /v0
+  brandColor: '#3B82F6',
+};
+````
+
+  </Step>
+  <Step title="Restart Service" icon="refresh-cw">
+    Run `npm run dev` or restart your server.
+  </Step>
+  <Step title="Verify" icon="check-circle">
+    Check the dashboard at `https://dashboard.example.com` for issues.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Join the community Discord for migration support and feedback.
+</Callout>
